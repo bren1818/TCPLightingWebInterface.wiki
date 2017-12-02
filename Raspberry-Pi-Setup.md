@@ -53,3 +53,21 @@ Once complete reboot
 ### Set a Static IP
 Rather than re-invent the wheel see: 
 [https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update](https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update)
+
+## Install Apache and PHP
+### Apache
+
+`sudo apt-get install apache2 apache2-utils`
+
+### PHP
+`sudo apt-get install php php7.0-curl php-xml php-pear php7.0-mysql php7.0-cgi`
+
+Restart Apache to recognize the PHP installation
+
+`sudo /etc/init.d/apache2 restart`
+
+
+## Installation Complete
+You should now have a fully functioning webserver capable of running the TCPLightingWebInterface
+
+The project files should be placed in **_/var/www/html_**
