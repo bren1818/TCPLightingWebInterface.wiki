@@ -59,6 +59,10 @@ Rather than re-invent the wheel see:
 
 `sudo apt-get install apache2 apache2-utils`
 
+Change Permissions on the html directory so the pi user ID has write permissions
+
+`sudo chmod 766 -R /var/www/html`
+
 ### PHP
 `sudo apt-get install php php7.0-curl php-xml php-pear php7.0-mysql php7.0-cgi`
 
