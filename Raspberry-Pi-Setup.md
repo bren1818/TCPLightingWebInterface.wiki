@@ -1,10 +1,10 @@
 Want to make your TCP Bulbs smart again? This can be done for as little as 35$ using a Raspberry Pi Zero W, this project and IFTTT.
 > These instructions apply equally to a Pi Zero W or a Pi 3 Model B: they make work on other models but have not been tested. Success has been had with this [Raspberry Pi Zero W Starter Kit](https://www.amazon.com/CanaKit-Raspberry-Wireless-Starter-Official/dp/B06XJQV162)
  
-# Basic Web Server Setup - TCPLightingWebInterface Only
 
-## OS Installation
-These instructions assume the use of the Raspberry Pi Foundation's quick install tool NOOBS (**N**ew **O**ut **O**f the **B**ox **S**oftware). NOOBS is preloaded on the kit linked above or it can be downloaded from the [NOOBS](https://www.raspberrypi.org/downloads/noobs/) webpage.
+# OS Installation
+## NOOBS (**N**ew **O**ut **O**f the **B**ox **S**oftware)
+These instructions assume the use of the Raspberry Pi Foundation's quick install tool NOOBS. NOOBS is preloaded on the kit linked above or it can be downloaded from the [NOOBS](https://www.raspberrypi.org/downloads/noobs/) webpage.
 
 1. Boot up with NOOBS SD card inserted
 	* Initial formatting and setup will occur
@@ -53,6 +53,10 @@ Once complete reboot
 ### Set a Static IP
 Rather than re-invent the wheel see: 
 [https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update](https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update)
+
+
+# Basic Web Server Setup - TCPLightingWebInterface Only
+
 
 ## Install Apache and PHP
 ### Apache
