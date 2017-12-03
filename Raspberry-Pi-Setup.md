@@ -55,6 +55,11 @@ Rather than re-invent the wheel see:
 [https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update](https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update)
 
 
+
+***
+> If you enabled SSH in the optional section you can now configure your Raspberry Pi remotely, using an SSH client:
+> [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is recommended for windows. MacOS and Linux have built-in clients
+
 # Basic Web Server Setup - TCPLightingWebInterface Only
 
 
@@ -124,6 +129,11 @@ Create the directories referenced above:
 `sudo mkdir -p /var/www/html/lighting.local/{public_html,logs}`
 
 Make sure that you do not put space after the comma between public_html and logs because it will create a folder named {public_html, and will cause an error when you reload Apache.
+
+Change Permissions on the public_html directory so the pi user ID has write permissions:
+
+`sudo chmod 766 -R /var/www/html/lighting.local/public_html`
+
 
 Link your virtual host file from the sites-available directory to the sites-enabled directory:
 
