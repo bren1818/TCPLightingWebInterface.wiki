@@ -63,9 +63,104 @@ Rather than re-invent the wheel see:
 
 `sudo apt-get install apache2 apache2-utils`
 
-Change Permissions on the html directory so the pi user ID has write permissions
+Change Permissions on the html directory so the pi user ID has write permissions:
 
 `sudo chmod 766 -R /var/www/html`
+
+### PHP
+`sudo apt-get install php php7.0-curl php-xml php-pear php7.0-mysql php7.0-cgi`
+
+Restart Apache to recognize the PHP installation:
+
+`sudo /etc/init.d/apache2 restart`
+
+
+## Installation Complete
+You should now have a fully functioning webserver capable of running the TCPLightingWebInterface
+
+The project files should be placed in **_/var/www/html_**
+
+
+# Advanced Web Server Setup - Full LAMP Stack With Virtual Hosts
+By configuring virtual hosts you can host multiple independent websites on the same server
+
+## Install Apache, Maria-DB and PHP
+### Apache
+
+`sudo apt-get install apache2 apache2-utils`
+
+By default, Apache listens on all IP addresses available to it. For all steps below, replace **lighting.local** with your domain name.
+
+Create a copy of the default Apache configuration file for your site:
+
+`sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/lighting.local.conf`
+
+Edit the new lighting.local.conf configuration file: 
+* 	Uncomment ServerName and replace lighting.local with your site’s IP or Fully Qualified Domain Name (FQDN). 
+* 	Enter the document root path and log directories as shown below
+* 	Add a Directory block before \<VirtualHost>:
+
+`sudo vi /etc/apache2/sites-available/lighting.local.conf`
+
+Example:
+```
+<Directory /var/www/html/lighting.local/public_html>
+       Require all granted
+</Directory>
+<VirtualHost *:80>
+        ServerName lighting.local
+        ServerAlias www.lighting.local
+        ServerAdmin webmaster@localhost
+        DocumentRoot /var/www/html/lighting.local/public_html
+        ErrorLog /var/www/html/lighting.local/logs/error.log
+        CustomLog /var/www/html/lighting.local/logs/access.log combined
+</VirtualHost>
+```
+
+The file example above has all comment sections removed for brevity; you may keep or remove the commented areas as you see fit. The ServerAlias directive allows you to include multiple domain names or subdomains for a single host. The example above allows visitors to use **lighting.local** or **www\.lighting.local** to navigate to this virtual host.
+
+Create the directories referenced above:
+
+`sudo mkdir -p /var/www/html/lighting.local/{public_html,logs}`
+
+Make sure that you do not put space after the comma between public_html and logs because it will create a folder named {public_html, and will cause an error when you reload Apache.
+
+Link your virtual host file from the sites-available directory to the sites-enabled directory:
+
+`sudo a2ensite lighting.local.conf`
+
+Disable the default virtual host to minimize security risks:
+
+`sudo a2dissite 000-default.conf`
+
+Restart Apache:
+
+`sudo /etc/init.d/apache2 restart`
+
+### Maria-DB
+Maria-DB AKA MySQL is not needed for this project but is useful if you want to use this server for other things
+
+`sudo apt install mysql-server`
+
+**Create a Database**
+
+Log into MySQL:
+
+`sudo mysql -u root`
+
+Create a password: Change NewPassword to your choice:
+
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH 'mysql_native_password' BY 'NewPassword';`
+
+Create a database and a user with permissions for it:
+
+> In this example, the database is called webdata, the user: webuser, and password: password:
+
+```
+CREATE DATABASE webdata;
+GRANT ALL ON webdata.* TO 'webuser' IDENTIFIED BY 'password';
+```
+
 
 ### PHP
 `sudo apt-get install php php7.0-curl php-xml php-pear php7.0-mysql php7.0-cgi`
@@ -78,4 +173,5 @@ Restart Apache to recognize the PHP installation
 ## Installation Complete
 You should now have a fully functioning webserver capable of running the TCPLightingWebInterface
 
-The project files should be placed in **_/var/www/html_**
+The project files should be placed in **_/var/www/html/lighting.local/public_html_**
+
