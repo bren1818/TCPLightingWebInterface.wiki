@@ -48,7 +48,7 @@ Even on a fresh install there are security updates available it’s recommended 
 
 Once complete reboot
 
-`sudo shutdown -r NOW`
+`sudo shutdown -r now`
 
 ### Set a Static IP
 Rather than re-invent the wheel see: 
