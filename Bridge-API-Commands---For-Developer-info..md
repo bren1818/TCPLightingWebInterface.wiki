@@ -79,36 +79,36 @@ Room On
 
 These various commands would be sent via curl to the bridge via a function like so:
 
-`function getCurlReturn($postDataString){`
-	`$URL = SCHEME."://".LIGTHING_URL.":".LIGHTING_PORT.API_PATH;`
+`function getCurlReturn($postDataString){
+	$URL = SCHEME."://".LIGTHING_URL.":".LIGHTING_PORT.API_PATH;
 	
-	`$ch = curl_init();`
-	`curl_setopt($ch, CURLOPT_URL, $URL);`
-	`curl_setopt($ch, CURLOPT_POST, true);`
-	`curl_setopt($ch, CURLOPT_POSTFIELDS, $postDataString);`
-	`if (SCHEME == 'https') {`
-		`curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);`
-		`curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 0);`
-	`}`
+	$ch = curl_init();
+	curl_setopt($ch, CURLOPT_URL, $URL);
+	curl_setopt($ch, CURLOPT_POST, true);
+	curl_setopt($ch, CURLOPT_POSTFIELDS, $postDataString);
+	if (SCHEME == 'https') {
+		curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+		curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 0);
+	}
 
-	`curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);`
+	curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 	
-	`$result = curl_exec($ch);`
+	$result = curl_exec($ch);
 	
-	`curl_close($ch);`
+	curl_close($ch);
 	
-	`return $result;`
-`}`
+	return $result;
+}`
 
 This will return an XML responnse which you can convert to an array or json via a function like so:
 
-`function xmlToArray($string){`
-	`$xml = simplexml_load_string($string);`
-	`$json = json_encode($xml);`
-	`$array = json_decode($json,TRUE);`
+`function xmlToArray($string){
+	$xml = simplexml_load_string($string);
+	$json = json_encode($xml);
+	$array = json_decode($json,TRUE);
 	
-	`return $array;`
-`}`
+	return $array;
+}`
  
 
 
