@@ -27,9 +27,9 @@ If the cron is not running on your raspberry pi, try the following:
 
 then un-comment the following line:
 
-# cron.*                          /var/log/cron.log
+`# cron.*                          /var/log/cron.log`
 
 save and quit - then restart rsyslog by:
 
-/etc/init.d/rsyslog restart
+`/etc/init.d/rsyslog restart`
 
