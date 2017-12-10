@@ -4,8 +4,8 @@ Placeholder
 Login to your system as root. At the commandline enter the following: `crontab -e` - this will open the crontab editor.
 
 Once in the crontab, add the following line:
-+
-+* * * * * php /var/www/html/runSchedule.php
+
+* * * * * php /var/www/html/runSchedule.php
 
 This will execute the runSchedule script every minute. Note, the smallest amount of time you can specify in a cron is a minute.
 
@@ -20,7 +20,9 @@ www-data  6737  0.0  4.3 183288 19148 ?        S    18:16   0:00 /usr/sbin/apach
 so, to apply that group to a user like the pi user, you can use the following commands:
 
 `pi@localhost:/ $ sudo usermod -a -G www-data pi`
+
 `pi@localhost:/ $ sudo chgrp -R www-data /var/www`
+
 `pi@localhost:/ $ sudo chmod -R g+w /var/www`
 
 In the above /var/www is the parent folder of the htdocs root. pi is the user I'm logged in with, www-data is the apache group.
