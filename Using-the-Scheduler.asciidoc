@@ -4,14 +4,16 @@ Placeholder
 Login to your system as root. At the commandline enter the following: `crontab -e` - this will open the crontab editor.
 
 Once in the crontab, add the following line:
-
-`* * * * * php /var/www/html/runSchedule.php`
++
++* * * * * php /var/www/html/runSchedule.php
 
 This will execute the runSchedule script every minute. Note, the smallest amount of time you can specify in a cron is a minute.
 
 If you are having permission issues (IE can't save the schedule) check what user group your webserver is running as, IE:
 
- `ps -aux | grep apache2` returns: 
+`ps -aux | grep apache2` 
+
+returns: 
 
 www-data  6737  0.0  4.3 183288 19148 ?        S    18:16   0:00 /usr/sbin/apache2 -k start
 
