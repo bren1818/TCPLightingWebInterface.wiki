@@ -27,5 +27,7 @@ so, to apply that group to a user like the pi user, you can use the following co
 
 In the above /var/www is the parent folder of the htdocs root. pi is the user I'm logged in with, www-data is the apache group.
 
+If the cron is not running on your raspberry pi see:
+https://raspberrypi.stackexchange.com/questions/3741/where-do-cron-error-message-go
 
 
