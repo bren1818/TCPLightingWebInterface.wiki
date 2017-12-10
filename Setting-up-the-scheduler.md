@@ -13,7 +13,7 @@ Login to your system as root. At the command line enter the following: `sudo cro
 
 Once in the crontab, add the following line:
 
-* * * * * /usr/bin/php /var/www/html/runSchedule.php > /home/pi/out.txt
+`* * * * * /usr/bin/php /var/www/html/runSchedule.php > /home/pi/out.txt`
 
 This will execute the runSchedule script every minute. Note, the smallest amount of time you can specify in a cron is a minute.
 
