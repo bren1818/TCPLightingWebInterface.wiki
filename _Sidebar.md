@@ -7,5 +7,6 @@
   * [Dynamic DNS Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Dynamic-DNS-Setup)
   * [IFTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)
   * [Setting Up The Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
+  * [Troubleshooting](https://github.com/bren1818/TCPLightingWebInterface/wiki/Troubleshooting)
 * [TCP Lighting ](https://github.com/bren1818/TCPLightingWebInterface/wiki/TCP-Lighting)
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
