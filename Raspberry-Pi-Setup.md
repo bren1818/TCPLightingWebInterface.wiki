@@ -134,6 +134,8 @@ Create the directories referenced above:
 
 Make sure that you do not put space after the comma between public_html and logs because it will create a folder named {public_html, and will cause an error when you reload Apache.
 
+Change Permissions on the html directory so the pi user ID has read/write/execute permissions and the Apache server has read/execute. 
+
 ```
 sudo chmod 755 -R /var/www/html
 sudo chown -R pi:www-data /var/www
