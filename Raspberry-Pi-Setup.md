@@ -134,10 +134,11 @@ Create the directories referenced above:
 
 Make sure that you do not put space after the comma between public_html and logs because it will create a folder named {public_html, and will cause an error when you reload Apache.
 
-Change Permissions on the public_html directory so the pi user ID has write permissions:
-
-`sudo chmod 766 -R /var/www/html/lighting.local/public_html`
-
+```
+sudo chmod 755 -R /var/www/html
+sudo chown -R pi:www-data /var/www
+sudo chmod u+rxw,g+rx-w,o-rwx /var/www
+```
 
 Link your virtual host file from the sites-available directory to the sites-enabled directory:
 
@@ -177,7 +178,7 @@ GRANT ALL ON webdata.* TO 'webuser' IDENTIFIED BY 'password';
 
 
 ### PHP
-`sudo apt-get install php php7.0-curl php-xml php-pear php7.0-mysql php7.0-cgi`
+`sudo apt-get install php libapache2-mod-php php7.0-curl php-xml php-pear php7.0-mysql php7.0-cgi`
 
 Restart Apache to recognize the PHP installation
 
