@@ -1,14 +1,10 @@
 ## System Requirements 
-The requirements for this project are very low and not at all CPU, Memory or Storage intensive. It can run along side your desktop, in a virtual machine or on a low powered standalone box like a Raspberry Pi Zero.
-
-At it's most basic all it needs is a working Apache installation with PHP installed with the xml and curl extensions
+At it's most basic all this project needs is a working Apache installation with PHP installed with the xml and curl extensions
 > While this project will most likely run with any webserver that works with PHP it has only been tested in environments running Apache
 
-If you don't want to dedicate a whole a box to this project:
-* It is known to work well on the [XAMPP Platform](https://www.apachefriends.org/index.html). As that is where it was originally developed. It can easily be run on server you may already have running other services. 
-* It has also been tested running in a Hyper-V VM
+The majority of our instructions will focus on using Raspbian on a Raspberry Pi 3 B or a Pi Zero W (we provide a [walk through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)). But for any users comfortable with Linux will easily transfer to other flavours. 
 
-If you wish to run it on a Raspberry Pi we have a [walk through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup) for setting up a new system
+Basic instructions are also provided for a windows based installation using the [XAMPP Platform](https://www.apachefriends.org/index.html).
 
 ## Installation in Apache on Raspbian
 > These instructions assume installation on a Raspberry Pi setup as described in our [walk through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup). Other Linux/Debian type operating systems will be similar
