@@ -81,31 +81,27 @@ If you plan to use the [IFTT Integration](https://github.com/bren1818/TCPLightin
 ## config.inc.php Customization
 To achieve local control of your lights generally only one variable must be edited
 
-define("LIGTHING_BRIDGE_IP", "_**192.168.1.TCP**_"); 
+`define("LIGTHING_BRIDGE_IP", "192.168.1.TCP");` 
 
 Edit 192.168.1.TCP to be the address of TCP Connected Bridge
 
+If you want to test or only intend to use local control you can jump to [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#syncing-the-gateway)
 
 
-> All variables in config.inc.php have notes describing them so we will hit on only the items necessary to achieve local function here. 
+> Unless otherwise noted Variables are boolean values. (0 & 1)
 
-define("LIGTHING_BRIDGE_IP", "192.168.1.TCP"); 	// IP address of TCP Bridge/Gateway
-define("LIGHTING_BRIDGE_PORT", "443");		// 443 for new firmware, 80 for legacy - If you don't know, leave it at 443
-define("LOCAL_URL", "http://localhost");	// Address of your webserver running this - this is used in runSchedule to call the API
+All Variables have comments describing their function extended descriptions will listed below for a few of them
 
-define("USER_EMAIL", "you@email.com"); 		// I think this is so you dont have to regenerate tokens if you run this script elsewhere
-define("USER_PASSWORD", "can-be-anything");	// can be anything
-define("USE_TOKEN_FILE", 1); 			// store the token in a file vs hard coding it below otherwise fill in line 51
+* `define("LOCAL_URL", "http://localhost");`
+  * If you have completed the Advanced Server setup you will want to change this url to the one you defined in the virtual host setup i.e. http://lighting.local
+* `define("USE_TOKEN_FILE", 1);`
+  * If you would rather not use an external file to hold the token set this value to 0
+  * When you run [the gateway sync](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#syncing-the-gateway) you will need to populate `define("TOKEN", "PASTE_TOKEN_HERE_IF_NOT_USING_TOKEN_FILE");` with the code that is generated
 
-define("FORCE_FADE_ON", 0);			//makes it so when lights are turned off they fade to 0 (Like Philips Bulbs)
-define("FORCE_FADE_OFF", 0);			//makes it so when lights are turned on they fade to their assigned value from 0 (Like Philips Bulbs)
-
-define("SAVE_SCHEDULE", 1); 			//saves schedule to a binary file on save sched.sched
-define("LOG_ACTIONS", 1); 			//saves completed actions to schedule.actioned
-define("LOG_API_CALLS", 1);							//log issued API calls
+Variables related to [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) and [the Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler) are described in the setup information for those functions
 
 ## Syncing the Gateway
 Once the files are installed open the URI of your new server in your browser of choice i.e. http://192.168.1.4
 
 You should see an image like the one below.
-![](https://user-images.githubusercontent.com/23568795/33867566-3e69bc42-dec3-11e7-87f3-3e8ccc7a5bd4.png)
+![](https://user-images.githubusercontent.com/23568795/33868112-aca2a7c0-dec6-11e7-87f7-1354f3e1efa5.png)
