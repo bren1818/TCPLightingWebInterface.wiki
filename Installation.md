@@ -54,7 +54,7 @@ Edit config.inc.php and .htaccess files per the install directions for the proje
 
 For simple config create blank tcp.token & sched.file and make it writeable by the web server
 
-``
+```
 touch tcp.token
 chmod 777 tcp.token
 touch sched.sched
