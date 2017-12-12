@@ -6,7 +6,7 @@ The majority of our instructions will focus on using Raspbian on a Raspberry Pi 
 
 Basic instructions are also provided for a windows based installation using the [XAMPP Platform](https://www.apachefriends.org/index.html).
 
-## Installation in Apache on Raspbian
+## Installation for Apache on Raspbian
 > These instructions assume installation on a Raspberry Pi setup as described in our [walk through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup). Other Linux/Debian type operating systems will be similar
 
 ### Install GIT and Clone the TCPLightingWebInterface Respository
@@ -38,11 +38,11 @@ Edit the variables inconfig.inc.php as described in the [config.inc.php Customiz
 
 `vi config.inc.php`
 
-If you plan to use the [IFTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)  also copy the .htaccess file
+If you plan to use the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)  also copy the .htaccess file
 
 `cp -R /home/pi/TCPLightingWebInterface/.htaccess .`
 
-Edit .htaccess as described in the [IFTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) documentation
+Edit .htaccess as described in the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) documentation
 
 `vi .htaccess`
 
@@ -57,7 +57,7 @@ touch schedule.actioned
 chmod 777 schedule.actioned
 ```
 
-## Installation in Apache on XAMPP Windows
+## Installation for Apache on XAMPP Windows
 > If you installed XAMPP using the defaults it created your document root at C:\xampp\htdocs
 
 Download a copy of the project
@@ -70,7 +70,7 @@ Extract the files and place them in your document root. The htdocs folder should
 
 Edit the variables in config.inc.php as described in the [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#configincphp-customization) section below
 
-If you plan to use the [IFTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) edit .htaccess as described.  Otherwise delete it
+If you plan to use the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) edit .htaccess as described.  Otherwise delete it
 
 
 
