@@ -1,0 +1,50 @@
+
+> These instructions assume installation on a Raspberry Pi setup as described in our [walk through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup). Other Linux/Debian type operating systems will be similar
+
+### Install GIT and Clone the TCPLightingWebInterface Respository
+`sudo apt install git`
+
+Change to your home directory
+
+`cd /home/pi`
+
+Clone the repository
+
+`git clone https://github.com/bren1818/TCPLightingWebInterface.git`
+
+You now have a copy of the base website
+
+Change to the public_html of your virtual host if you created one i.e.
+
+`cd /var/www/html/lighting.local/public_html`
+
+or the default html directory if you didn't
+
+`cd /var/www/html/`
+
+copy the cloned project to this directory
+
+`cp -R /home/pi/TCPLightingWebInterface/* .`
+
+Edit the variables inconfig.inc.php as described in the [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#configincphp-customization) section below
+
+`vi config.inc.php`
+
+If you plan to use the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)  also copy the .htaccess file
+
+`cp -R /home/pi/TCPLightingWebInterface/.htaccess .`
+
+Edit .htaccess as described in the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) documentation
+
+`vi .htaccess`
+
+Create blank config files and make them writeable by the web server
+
+```
+touch tcp.token
+chmod 777 tcp.token
+touch sched.sched
+chmod 777 sched.sched
+touch schedule.actioned
+chmod 777 schedule.actioned
+```
