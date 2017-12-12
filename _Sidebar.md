@@ -1,5 +1,5 @@
 * [Home](https://github.com/bren1818/TCPLightingWebInterface/wiki)
-* [Project Installation & Configuration](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation)
+* [Installation & Configuration](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation)
   * [Installation for Apache on Raspbian](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-Raspbian)
   * [Installation for Apache on XAMPP (Windows)](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-XAMPP-Windows)
   * [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/Configuration-and-Gateway-Sync#configincphp-customization)
