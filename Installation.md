@@ -38,7 +38,7 @@ copy the cloned project to this directory
 
 `cp -R /home/pi/TCPLightingWebInterface/* .`
 
-Edit config.inc.php and .htaccess files per the install directions for the project
+Edit config.inc.php as described in the [config.inc.php Configuration](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#configincphp)
 
 `vi config.inc.php`
 
@@ -63,4 +63,4 @@ chmod 777 sched.sched
 
 
 
-## config.inc.php
+## config.inc.php Customization
