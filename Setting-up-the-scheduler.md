@@ -33,3 +33,17 @@ save and quit - then restart rsyslog by:
 
 `/etc/init.d/rsyslog restart`
 
+# config.inc.php Variables
+`define("SAVE_SCHEDULE", 1);`
+
+Enabling this will save your schedule to a file called sched.sched  
+
+`date_default_timezone_set("America/Regina");`
+
+Lookup up your timezone at http://php.net/manual/en/timezones.php this will let you create your schedules based on your local time
+
+```
+define("LATITUDE", 50.445211);
+define("LONGITUDE", -104.618894);
+```
+To use the sunrise and sunset functions look up your own location at http://latlong.net
