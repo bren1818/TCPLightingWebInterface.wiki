@@ -64,9 +64,22 @@ Rather than re-invent the wheel see:
 
 
 ## Install Apache and PHP
+> The instructions below assume a basic knowledge of the vi text editor. It's use can be substituted by the editor of your choice 
+
 ### Apache
 
 `sudo apt-get install apache2 apache2-utils`
+
+> While not required we will make a small security tweak to Apache so that it doesn't broadcast a bunch of version information. While this doesn't secure your server in any way. By not making that information available to would be hackers, it can reduce your appeal as a target.
+
+`sudo vi /etc/apache2/apache2.conf`
+
+add the lines below to the end of the file. They will take affect when we restart Apache after the PHP install
+
+```
+ServerSignature Off
+ServerTokens Prod
+```
 
 Change Permissions on the html directory so the pi user ID has read/write/execute permissions and the Apache server has read/execute. 
 
@@ -94,9 +107,22 @@ The project files should be placed in **_/var/www/html_**
 By configuring virtual hosts you can host multiple independent websites on the same server
 
 ## Install Apache, Maria-DB and PHP
+> The instructions below assume a basic knowledge of the vi text editor. It's use can be substituted by the editor of your choice 
+
 ### Apache
 
 `sudo apt-get install apache2 apache2-utils`
+
+> While not required we will make a small security tweak to Apache so that it doesn't broadcast a bunch of version information. While this doesn't secure your server in any way. By not making that information available to would be hackers, it can reduce your appeal as a target.
+
+`sudo vi /etc/apache2/apache2.conf`
+
+add the lines below to the end of the file. They will take affect when we restart Apache after the PHP install
+
+```
+ServerSignature Off
+ServerTokens Prod
+```
 
 By default, Apache listens on all IP addresses available to it. For all steps below, replace **lighting.local** with your domain name.
 
