@@ -8,6 +8,8 @@ Basic instructions are also provided for a windows based installation using the 
 
 * OS Specific Installation
   * [Installation for Apache on Raspbian](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-Raspbian)
+  * [Installation for Apache on XAMPP Windows](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-XAMPP-Windows)
+* [Configuration and Gateway Sync](https://github.com/bren1818/TCPLightingWebInterface/wiki/Configuration-and-Gateway-Sync)
 * [Raspberry Pi Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
   * [OS Installation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#os-installation)
   * [Basic Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#basic-web-server-setup---tcplightingwebinterface-only)
