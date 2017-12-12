@@ -1,6 +1,6 @@
 * [Home](https://github.com/bren1818/TCPLightingWebInterface/wiki)
 * [Installation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation)
-  * [Obtain and Configure the Project Files](https://github.com/bren1818/TCPLightingWebInterface/wiki/Obtain-and-Configure-the-Project-Files)
+  * [Configuration and Gateway Sync](https://github.com/bren1818/TCPLightingWebInterface/wiki/Configuration-and-Gateway-Sync)
   * [Raspberry Pi Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
      * [OS Installation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#os-installation)
      * [Basic Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#basic-web-server-setup---tcplightingwebinterface-only)
