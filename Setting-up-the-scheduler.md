@@ -1,4 +1,4 @@
-Navigate to the Lighting Scheduler page of the web app. 
+Navigate to the Lighting Scheduler page of the web app. (It's at the bottom)
 
 Setup your schedule using the GUI.  Setup the Scheduler to run as a Windows Task or Cron as outlined below.
 
@@ -9,7 +9,7 @@ Import the 'Sample Windows Task Scheduler file.xml' into Task Scheduler. Set it 
 
 # Raspberry Pi / Linux
 
-Login to your system as root. At the command line enter the following: `sudo crontab -e` - this will open the crontab editor.
+Login to your system. At the command line enter the following: `sudo crontab -e` - this will open the crontab editor.
 
 Once in the crontab, add the following line:
 
@@ -21,7 +21,7 @@ This will execute the runSchedule script every minute. Note, the smallest amount
 **/var/www/html/runSchedule.ph is the path to the runSchedule.php script file
 ** > /home/pi/out.txt isn't required it just outputs the output to a file.
 
-If the cron is not running on your raspberry pi, try the following:
+If the cron job is not running on your raspberry pi, try the following:
 
 `vi /etc/rsyslog.conf`
 
