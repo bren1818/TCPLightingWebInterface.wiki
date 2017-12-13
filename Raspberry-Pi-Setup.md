@@ -186,15 +186,21 @@ Maria-DB AKA MySQL is not needed for this project but is useful if you want to u
 
 `sudo apt install mysql-server`
 
+**Secure the Database**
+
+`sudo mysql_secure_installation`
+
+* Hit enter when prompted for the password, as there is no default root password.
+* Hit enter to set a new password
+  * Type the new password, hit enter
+  * Re-type the password, hit enter
+* Hit enter for each of the remaining prompts
+
 **Create a Database**
 
 Log into MySQL:
 
 `sudo mysql -u root`
-
-Create a password: Change NewPassword to your choice:
-
-`ALTER USER 'root'@'localhost' IDENTIFIED WITH 'mysql_native_password' BY 'NewPassword';`
 
 Create a database and a user with permissions for it:
 
