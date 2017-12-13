@@ -1,4 +1,3 @@
-# Manufacturer Documentation
 > These are some useful sections from the original TCP Connected Gateway documentation. Complete original documents are available in the [TCP Documents](https://github.com/bren1818/TCPLightingWebInterface/tree/master/TCP%20documents) folder of the project
 
 ## Gateway Overview
