@@ -106,6 +106,7 @@ The project files should be placed in **_/var/www/html_**
 # Advanced Web Server Setup - Full LAMP Stack With Virtual Hosts
 By configuring virtual hosts you can host multiple independent websites on the same server
 
+> If you are planning to use a Dynamic DNS provided hostname. It is recommended to go through our [Dynamic DNS Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Dynamic-DNS-Setup) before continuing
 ## Install Apache, Maria-DB and PHP
 > The instructions below assume a basic knowledge of the vi text editor. It's use can be substituted by the editor of your choice 
 
