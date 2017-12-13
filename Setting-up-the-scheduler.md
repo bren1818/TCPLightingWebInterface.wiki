@@ -15,7 +15,7 @@ Once in the crontab, add the following line:
 
 `* * * * * /usr/bin/php /var/www/html/runSchedule.php > /home/pi/out.txt`
 
-This will execute the runSchedule script every minute. Note, the smallest amount of time you can specify in a cron is a minute.
+This will execute the runSchedule script every minute. Note, the smallest amount of time you can specify in a cron job is a minute.
 
 **/usr/bin/php is the path to your PHP binary
 **/var/www/html/runSchedule.ph is the path to the runSchedule.php script file
