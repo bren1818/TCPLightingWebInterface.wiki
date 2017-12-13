@@ -15,5 +15,5 @@
   * [Troubleshooting](https://github.com/bren1818/TCPLightingWebInterface/wiki/Troubleshooting)
   * [Advanced Configurations](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations)
 
-* [TCP Lighting ](https://github.com/bren1818/TCPLightingWebInterface/wiki/TCP-Lighting)
+* [Manufacturer Documentation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Manufacturer-Documentation)
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
