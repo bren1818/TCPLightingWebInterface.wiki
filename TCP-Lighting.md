@@ -1,4 +1,4 @@
-# TCP Connected Lighting: Manufacturer Documentation
+# Manufacturer Documentation
 
 ## Gateway Overview
 The following illustration shows the different ports, buttons, and indicators on the Gateway. You can use it as a reference during installation or while following the instructions or performing tasks.
