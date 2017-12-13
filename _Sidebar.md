@@ -14,7 +14,7 @@
   * [Dynamic DNS Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Dynamic-DNS-Setup)
   * [Troubleshooting](https://github.com/bren1818/TCPLightingWebInterface/wiki/Troubleshooting)
   * [Advanced Configurations](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations)
-    * [Let's Encrypt SSL Certificates](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations#lets-encrypt-ssl-certificates)
+    * [Let's Encrypt](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations#lets-encrypt-ssl-certificates)
 
 * [Manufacturer Documentation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Manufacturer-Documentation)
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
