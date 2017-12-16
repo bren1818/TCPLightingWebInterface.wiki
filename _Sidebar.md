@@ -8,9 +8,9 @@
   * [Setting Up The Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
 * Host Configuration
   * [Raspberry Pi Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
-     * [OS Installation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#os-installation)
-     * [Basic Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#basic-web-server-setup---tcplightingwebinterface-only)
-     * [Advanced Server w/ Virtual Hosts](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup#advanced-web-server-setup---full-lamp-stack-with-virtual-hosts)
+     * [OS Installation](https://github.com/bren1818/TCPLightingWebInterface/wiki/OS-Installation)
+     * [Basic Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/Web-Server-Setup---TCPLightingWebInterface-Only)
+     * [Advanced Server w/ Virtual Hosts](https://github.com/bren1818/TCPLightingWebInterface/wiki/Web-Server---Full-LAMP-Stack-With-Virtual-Hosts)
   * [Dynamic DNS Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Dynamic-DNS-Setup)
   * [Troubleshooting](https://github.com/bren1818/TCPLightingWebInterface/wiki/Troubleshooting)
   * [Advanced Configurations](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations)
