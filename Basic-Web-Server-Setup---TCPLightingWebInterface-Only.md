@@ -1,5 +1,5 @@
 > If you enabled SSH in the optional section you can now configure your Raspberry Pi remotely, using an SSH client:
-> [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is recommended for windows. MacOS and Linux have built-in clients
+> [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is a commonly used client for windows. MacOS and Linux have built-in clients
 
 
 ## Install Apache and PHP
