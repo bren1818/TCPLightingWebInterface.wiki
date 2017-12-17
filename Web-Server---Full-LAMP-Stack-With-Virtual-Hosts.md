@@ -125,3 +125,4 @@ You should now have a fully functioning webserver capable of running the TCPLigh
 
 The project files should be placed in **_/var/www/html/lighting.local/public_html_**
 
+#### You are now ready to move on to [Dynamic DNS Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Dynamic-DNS-Setup)
