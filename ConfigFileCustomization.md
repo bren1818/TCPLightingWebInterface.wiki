@@ -22,3 +22,4 @@ All Variables have comments describing their function extended descriptions will
 
 Variables related to [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) and [the Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler) are described in the setup information for those functions
 
+#### You are now ready to move on to [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Syncing-the-Gateway)
