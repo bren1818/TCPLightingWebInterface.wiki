@@ -9,11 +9,28 @@
 
 `sudo apt-get install apache2 apache2-utils`
 
-> While not required we will make a small security tweak to Apache so that it doesn't broadcast a bunch of version information. While this doesn't secure your server in any way. By not making that information available to would be hackers, it can reduce your appeal as a target.
+Edit apache.conf to enable .htaccess and remove excessively informative server headers
 
 `sudo vi /etc/apache2/apache2.conf`
 
-add the lines below to the end of the file. They will take affect when we restart Apache after the PHP install
+To enable .htaccess to perform some IP based lockdown functions, find the entries below:
+```
+<Directory /var/www/>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+</Directory>
+```
+change `AllowOverride None` to `AllowOverride All`  The finished entry should now look like:
+```
+<Directory /var/www/>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+</Directory>
+```
+
+To turn off the excessive header info, add the lines below to the end of the file. 
 
 ```
 ServerSignature Off
