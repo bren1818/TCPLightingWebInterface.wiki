@@ -7,8 +7,8 @@ These instructions assume the use of the Raspberry Pi Foundation's quick install
 2. Change KB and Language as appropriate
 	* Raspian defaults to the UK keyboard layout
 3. Connect to Wi-Fi using the menu option at the top
-	* Because we didn't have network on startup and depending on if your NOOBS install is the Offline or Network only installer you may see only two or no options for install. In either instance the item we need is not available
-4. Restart your R-Pi (power pull unless case has reset button)
+4. Wait a moment and the Operating system list should refresh. 
+        * If does not refresh restart your R-Pi (power pull unless case has reset button)
 	* Now that you have internet access there are more options
 5. Choose Raspian Lite and install
 	* Depending on your internet and SD card speed this can take awhile
@@ -51,4 +51,29 @@ Rather than re-invent the wheel see:
 [https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update](https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update)
 
 
+#### You are now ready to move on to either:
+* [Standalone Server Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/StandalonePi)
+* [Multi-Use Server Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/MultiUsePi)
+
+
+
+
+### Troubleshooting
+
+#### No Wi-Fi after OS Install (Pi Zero W)
+> Sometimes after initial install we have found that the Wi-Fi configured during install is not available we can re-enter the connection information in raspi-config
+
+`sudo raspi-config`
+
+Then use up/down and enter to move through the menus
+* 2 Network Options
+* N2 Wi-Fi
+* Type Your SSID (Wi-Fi network name) Then hit Enter/Return
+* Type Your Wi-Fi password Then hit Enter/Return
+
+Once you return to the main menu. Tab to finish and hit Enter/Return
+
+You will most likely need to reboot to establish Wi-Fi connection
+
+`sudo shutdown -r now`
 
