@@ -1,4 +1,4 @@
-> If you have your own private domain name that you wish to use and have a static IP or a way to dynamically update it then you can skip this section
+> If you have your own private domain name that you wish to use and have a static IP or a way to dynamically update it then you can skip this section. 
 
 # What is Dynamic DNS?
 
@@ -6,7 +6,9 @@ Dynamic DNS, also known as DDNS, solves the problem of ever changing residential
 
 > While there are many DDNS providers [NoIP.com](http://noip.com) is a free provider who provide a client that will work on a Raspberry Pi webserver
 
-This page is a mirror of the official No-IP knowledgebase article. http://www.noip.com/support/knowledgebase/install-ip-duc-onto-raspberry-pi/
+**_You will need an account on [noip.com](http://noip.com) to use their service_**
+
+This page is a mirror of the official No-IP [knowledgebase article](http://www.noip.com/support/knowledgebase/install-ip-duc-onto-raspberry-pi/).
 
 # How to Install the No-IP DUC on Raspberry Pi
 
