@@ -26,10 +26,6 @@ copy the cloned project to this directory
 
 `cp -R /home/pi/TCPLightingWebInterface/* .`
 
-Edit the variables inconfig.inc.php as described in the [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation#configincphp-customization) section below
-
-`vi config.inc.php`
-
 If you plan to use the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)  also copy the .htaccess file
 
 `cp -R /home/pi/TCPLightingWebInterface/.htaccess .`
@@ -52,3 +48,5 @@ chmod 777 sched.sched
 touch schedule.actioned
 chmod 777 schedule.actioned
 ```
+
+#### You can now move on to [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/ConfigFileCustomization)
