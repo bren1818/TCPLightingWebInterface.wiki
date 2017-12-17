@@ -3,11 +3,9 @@ IFTTT: (**IF** **T**his, **T**hen **T**hat) is a web service that helps connect 
 
 ***
 
-
-> While generally self explanatory we will go through the config.inc.php variables related to IFTT first
-
-
 # config.inc.php Variables
+
+> We will need to edit the config.inc.php variables related to IFTT first
 
 `define("ALLOW_EXTERNAL_API_ACCESS", 1);`
 
