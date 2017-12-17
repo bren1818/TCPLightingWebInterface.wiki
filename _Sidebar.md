@@ -6,7 +6,7 @@
   * [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Syncing-the-Gateway)
   * [IFTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)
   * [Setting Up The Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
-* [Raspberry Pi Setup Walk-through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
+* [Pi Setup Walk-through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
    * [Standalone Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/StandalonePi)
 * [Manufacturer Documentation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Manufacturer-Documentation)
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
