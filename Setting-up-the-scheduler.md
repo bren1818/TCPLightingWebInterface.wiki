@@ -47,3 +47,5 @@ define("LATITUDE", 50.445211);
 define("LONGITUDE", -104.618894);
 ```
 To use the sunrise and sunset functions look up your own location at http://latlong.net
+
+#### You are now ready to move on to [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)
