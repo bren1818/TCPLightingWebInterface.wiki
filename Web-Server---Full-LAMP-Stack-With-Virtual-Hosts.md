@@ -12,18 +12,11 @@ By configuring virtual hosts you can host multiple independent websites on the s
 
 `sudo apt-get install apache2 apache2-utils`
 
-> While not required we will make a small security tweak to Apache so that it doesn't broadcast a bunch of version information. While this doesn't secure your server in any way. By not making that information available to would be hackers, it can reduce your appeal as a target.
+Edit apache.conf to enable .htaccess and excessively informative server headers
 
 `sudo vi /etc/apache2/apache2.conf`
 
-add the lines below to the end of the file. They will take affect when we restart Apache after the PHP install
-
-```
-ServerSignature Off
-ServerTokens Prod
-```
-
-By default, Apache listens on all IP addresses available to it. For all steps below, replace **lighting.local** with your domain name.
+By default, Apache listens on all IP addresses available to it and directs all requests to the primary website. To direct requests for your domain to the correct site we will configure it as a virtual host. For all steps below, replace **lighting.local** with your domain name.
 
 Create a copy of the default Apache configuration file for your site:
 
@@ -39,6 +32,8 @@ Edit the new lighting.local.conf configuration file:
 Example:
 ```
 <Directory /var/www/html/lighting.local/public_html>
+       Options Indexes FollowSymLinks
+       AllowOverride All
        Require all granted
 </Directory>
 <VirtualHost *:80>
@@ -74,6 +69,17 @@ Link your virtual host file from the sites-available directory to the sites-enab
 Disable the default virtual host to minimize security risks:
 
 `sudo a2dissite 000-default.conf`
+
+Edit apache.conf to remove excessively informative server headers:
+
+`sudo vi /etc/apache2/apache2.conf`
+
+To turn off the excessive header info, add the lines below to the end of the file. 
+
+```
+ServerSignature Off
+ServerTokens Prod
+```
 
 Restart Apache:
 
