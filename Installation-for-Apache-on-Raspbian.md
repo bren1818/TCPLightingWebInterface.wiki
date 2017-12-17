@@ -49,4 +49,4 @@ touch schedule.actioned
 chmod 777 schedule.actioned
 ```
 
-#### You can now move on to [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/ConfigFileCustomization)
+#### You now ready to move on to [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/ConfigFileCustomization)
