@@ -1,3 +1,12 @@
+# What is IFTTT?
+IFTTT: (**IF** **T**his, **T**hen **T**hat) is a web service that helps connect devices and other web services together through chains of simple conditional statements, called applets. These applets can then perform functions and provide interactivity beyond the scope of the original devices and services.
+
+***
+
+
+> While generally self explanatory we will go through the config.inc.php variables related to IFTT first
+
+
 # config.inc.php Variables
 
 `define("ALLOW_EXTERNAL_API_ACCESS", 0); //Allow outside access (Non Lan) (1 = true, 0 = false)`
