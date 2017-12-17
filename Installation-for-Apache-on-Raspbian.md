@@ -34,9 +34,11 @@ If you plan to use the [IFTTT Integration](https://github.com/bren1818/TCPLighti
 
 `cp -R /home/pi/TCPLightingWebInterface/.htaccess .`
 
-Edit .htaccess as described in the [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) documentation
+Edit .htaccess to reflect you local subnet or you will not be able to access the site
 
 `vi .htaccess`
+
+Change `Allow from 192.168.1.1/24   #Local Network` to represent your local subnet ie. `Allow from 172.16.1.1/24   #Local Network`
 
 Create blank config files and make them writeable by the web server
 
