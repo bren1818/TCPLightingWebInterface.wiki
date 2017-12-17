@@ -12,10 +12,6 @@ By configuring virtual hosts you can host multiple independent websites on the s
 
 `sudo apt-get install apache2 apache2-utils`
 
-Edit apache.conf to enable .htaccess and excessively informative server headers
-
-`sudo vi /etc/apache2/apache2.conf`
-
 By default, Apache listens on all IP addresses available to it and directs all requests to the primary website. To direct requests for your domain to the correct site we will configure it as a virtual host. For all steps below, replace **lighting.local** with your domain name.
 
 Create a copy of the default Apache configuration file for your site:
