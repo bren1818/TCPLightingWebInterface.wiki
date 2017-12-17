@@ -6,3 +6,5 @@ You should see an image like the one below.
 All you should need to do at this point is hit the sync button on your gateway and then reload the webpage.
 
 If that doesn't work ensure you have made the [tcp.token file writeable](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-Raspbian) and that the gateway ip is set in [config.inc.php](https://github.com/bren1818/TCPLightingWebInterface/wiki/ConfigurationFileCustomization)
+
+#### You are now ready to move on to [Scheduler Configuration](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
