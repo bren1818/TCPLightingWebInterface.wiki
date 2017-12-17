@@ -51,9 +51,9 @@ Rather than re-invent the wheel see:
 [https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update](https://www.modmypi.com/blog/how-to-give-your-raspberry-pi-a-static-ip-address-update)
 
 
-#### You are now ready to move on to either:
-* [Standalone Server Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/StandalonePi)
-* [Multi-Use Server Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/MultiUsePi)
+#### You are now ready to continue with either:
+* [Standalone Server Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Web-Server---TCPLightingWebInterface-Only)
+* [Multi-Use Server Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Web-Server---Full-LAMP-Stack-With-Virtual-Hosts)
 
 
 
