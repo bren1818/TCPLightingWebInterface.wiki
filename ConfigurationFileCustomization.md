@@ -1,5 +1,6 @@
-
 ## config.inc.php Customization
+All configuration values are stored in config.inc.php
+
 To achieve local control of your lights generally only one variable must be edited
 
 `define("LIGTHING_BRIDGE_IP", "192.168.1.TCP");` 
@@ -21,8 +22,3 @@ All Variables have comments describing their function extended descriptions will
 
 Variables related to [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration) and [the Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler) are described in the setup information for those functions
 
-## Syncing the Gateway
-Once the files are installed open the URI of your new server in your browser of choice i.e. http://192.168.1.4
-
-You should see an image like the one below.
-![](https://user-images.githubusercontent.com/23568795/33868112-aca2a7c0-dec6-11e7-87f7-1354f3e1efa5.png)
