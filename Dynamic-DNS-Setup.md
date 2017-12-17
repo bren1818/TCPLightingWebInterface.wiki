@@ -53,3 +53,5 @@ To confirm that the service is working properly you can run the following comman
 
 `sudo noip2 ­-S`
 (Capital “S”)
+
+#### You are now ready to move on to [Let's Encrypt Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations#lets-encrypt-ssl-certificates)
