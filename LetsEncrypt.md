@@ -27,9 +27,4 @@ The Certbot packages on your system come with a cron job that will renew your ce
 
 The cron file is automatically created in /etc/cron.d
 
-
-
-
-
-
-
+#### You are now ready to move on to the [WebInterface Install](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-Raspbian)
