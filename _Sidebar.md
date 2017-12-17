@@ -8,5 +8,6 @@
   * [Setting Up The Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
 * [Pi Setup Walk-through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
    * [Standalone Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/StandalonePi)
+   * [Multi-Use Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/MultiUsePi)
 * [Manufacturer Documentation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Manufacturer-Documentation)
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
