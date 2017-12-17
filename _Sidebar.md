@@ -5,7 +5,7 @@
   * [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/ConfigFileCustomization)
   * [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Syncing-the-Gateway)
   * [Setting Up The Scheduler](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
-  * [IFTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)
+  * [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)
 * [Pi Setup Walk-through](https://github.com/bren1818/TCPLightingWebInterface/wiki/Raspberry-Pi-Setup)
    * [Standalone Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/StandalonePi)
    * [Multi-Use Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/MultiUsePi)
