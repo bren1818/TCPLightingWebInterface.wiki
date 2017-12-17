@@ -55,3 +55,23 @@ The default external port assumes HTTPS on 443. If for some reason you need to c
 5. Configure the Simple Phrase as you see fit. For example, an action I’d like is to be able to say “Hey Google Turn on the Kitchen Lights”.
 
 ![](https://user-images.githubusercontent.com/23568795/34077708-04ef6e10-e2d0-11e7-8ea5-aab2202859a0.png)
+
+6. Once you’ve configured the trigger, the next step is to configure the “that”. Click on the +that.
+
+![](https://user-images.githubusercontent.com/23568795/34077710-05336976-e2d0-11e7-94c9-cfd4f298cb84.png)
+
+7. Search for and Select “Web Hooks” 
+
+![](https://user-images.githubusercontent.com/23568795/34077712-05661a74-e2d0-11e7-8c9c-34a92b9b5e65.png)
+
+8. Webhooks currently only has one option (“Make a web request”). Select it.
+
+![](https://user-images.githubusercontent.com/23568795/34077713-057f6b32-e2d0-11e7-9c33-62c4e662e5f5.png)
+
+9. Got back to the TCPLightingWebInterface page and select **IFTTT Query Builder** at the top of the screen
+
+![](https://user-images.githubusercontent.com/23568795/34077778-51dd8778-e2d2-11e7-9e43-efaf468c35a2.png)
+
+10. Next select the Device, Room or Scene from the dropdown list that you would like to control
+
+![](https://user-images.githubusercontent.com/23568795/34077783-6b793baa-e2d2-11e7-8161-2f3f617705d7.png)
