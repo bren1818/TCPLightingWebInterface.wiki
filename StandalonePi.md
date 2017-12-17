@@ -9,5 +9,3 @@
 1.  [Syncing the Gateway](https://github.com/bren1818/TCPLightingWebInterface/wiki/Syncing-the-Gateway)
 1.  [Scheduler Configuration](https://github.com/bren1818/TCPLightingWebInterface/wiki/Setting-up-the-scheduler)
 1.  [IFTTT Integration](https://github.com/bren1818/TCPLightingWebInterface/wiki/IFTTT-Integration)
-
-  * [Troubleshooting](https://github.com/bren1818/TCPLightingWebInterface/wiki/Troubleshooting)
