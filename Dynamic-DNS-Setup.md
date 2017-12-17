@@ -1,3 +1,5 @@
+> If you have your own private domain name that you wish to use and have a static IP or a way to dynamically update it then you can skip this section
+
 # What is Dynamic DNS?
 
 Dynamic DNS, also known as DDNS, solves the problem of ever changing residential IP addresses by associating your address with a consistent domain name without the need to buy a pricey static IP.
