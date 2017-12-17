@@ -38,7 +38,7 @@ Edit .htaccess to reflect you local subnet or you will not be able to access the
 
 `vi .htaccess`
 
-Change `Allow from 192.168.1.1/24   #Local Network` to represent your local subnet ie. `Allow from 172.16.1.1/24   #Local Network`
+Change `Allow from 192.168.1.1/24   #Local Network` to represent your local subnet ie. `Allow from 172.16.1.1/24`
 
 Create blank config files and make them writeable by the web server
 
