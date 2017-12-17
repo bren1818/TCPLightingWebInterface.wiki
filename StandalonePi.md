@@ -1,7 +1,7 @@
 ## Standalone Server on a Raspberry Pi
 
 1. [OS Installation](https://github.com/bren1818/TCPLightingWebInterface/wiki/OS-Installation)
-1. [Apache & PHP install](https://github.com/bren1818/TCPLightingWebInterface/wiki/Web-Server-Setup---TCPLightingWebInterface-Only)
+1. [Apache & PHP install](https://github.com/bren1818/TCPLightingWebInterface/wiki/Web-Server---TCPLightingWebInterface-Only)
 1. [Dynamic DNS Setup](https://github.com/bren1818/TCPLightingWebInterface/wiki/Dynamic-DNS-Setup)
 1. [Let's Encrypt](https://github.com/bren1818/TCPLightingWebInterface/wiki/Advanced-Configurations#lets-encrypt-ssl-certificates)
 1.  [WebInterface Install](https://github.com/bren1818/TCPLightingWebInterface/wiki/Installation-for-Apache-on-Raspbian)
