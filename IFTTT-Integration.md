@@ -31,7 +31,7 @@ If set will ignore any requests no coming in on the port defined below. While th
 
 `define("EXTERNAL_PORT", 443); //if you wish to use an alternate external port change this number to the corresponding port number`
 
-The default external port assumes HTTPS on 443. If for some reason you need to change the port you will most likely need to reconfigure apache to listen on that alternate port as well
+The default external port assumes HTTPS on 443. If for some reason you need to change the port you will need to reconfigure apache to listen on that alternate port as well
 
 # Creating an IFTTT applet
 > Before beginning you need an account with [IFTTT](https://ifttt.com)
@@ -75,3 +75,13 @@ The default external port assumes HTTPS on 443. If for some reason you need to c
 10. Next select the Device, Room or Scene from the dropdown list that you would like to control
 
 ![](https://user-images.githubusercontent.com/23568795/34077783-6b793baa-e2d2-11e7-8161-2f3f617705d7.png)
+
+11. The Query Builder will automatically generate the api urls for On and Off. As well it generates **Phrase with Number** commands for setting bulb intensity
+
+![](https://user-images.githubusercontent.com/23568795/34077850-5efdfe0a-e2d3-11e7-940e-339b1db20c74.png)
+
+12. Paste the generated link into the “URL” Box of the webhook form. Leave the Method as GET and click “Create action”.
+
+![](https://user-images.githubusercontent.com/23568795/34077714-0597c060-e2d0-11e7-9ed4-f22c443bdf61.png)
+
+13. You should now be able to use the command you created. It is recommended that you at least create an On and Off action for any bulbs, rooms, scenes you wish to control
