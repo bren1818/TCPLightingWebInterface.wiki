@@ -83,3 +83,7 @@ The default external port assumes HTTPS on 443. If for some reason you need to c
 ![](https://user-images.githubusercontent.com/23568795/34077714-0597c060-e2d0-11e7-9ed4-f22c443bdf61.png)
 
 13. You should now be able to use the command you created. It is recommended that you at least create an On and Off action for any bulbs, rooms, scenes you wish to control
+
+> Continue creating IFTTT applets for any additional lights you wish to control
+
+#### At this point installation is complete.  
