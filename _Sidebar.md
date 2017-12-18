@@ -11,3 +11,5 @@
    * [Multi-Use Server](https://github.com/bren1818/TCPLightingWebInterface/wiki/MultiUsePi)
 * [Manufacturer Documentation](https://github.com/bren1818/TCPLightingWebInterface/wiki/Manufacturer-Documentation)
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
+* Additional Project Information
+  * [API Command List](https://github.com/bren1818/TCPLightingWebInterface/wiki/Project-API)
