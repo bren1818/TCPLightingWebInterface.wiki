@@ -43,10 +43,17 @@ Create blank config files and make them writeable by the web server
 ```
 touch tcp.token
 chmod 777 tcp.token
-touch sched.sched
-chmod 777 sched.sched
+touch schedule.sched
+chmod 777 schedule.sched
 touch schedule.actioned
 chmod 777 schedule.actioned
+```
+
+Create logs directory and make writeable by the web server
+
+```
+mkdir logs
+chmod 777 logs
 ```
 
 #### You now ready to move on to [config.inc.php Customization](https://github.com/bren1818/TCPLightingWebInterface/wiki/ConfigFileCustomization)
