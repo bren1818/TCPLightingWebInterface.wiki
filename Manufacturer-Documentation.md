@@ -1,4 +1,6 @@
-> These are some useful sections from the original TCP Connected Gateway documentation. Complete original documents are available in the [TCP Documents](https://github.com/bren1818/TCPLightingWebInterface/tree/master/TCP%20documents) folder of the project
+> These are some useful sections from the original TCP Connected Gateway documentation. Complete original documents are available below
+* [Quick Start Guide](https://github.com/bren1818/TCPLightingWebInterface/files/1566678/Quick.Start.Guide.pdf)
+* [User's Manual](https://github.com/bren1818/TCPLightingWebInterface/files/1566679/Remote.Lighting.Kit.pdf)
 
 ## Gateway Overview
 The following illustration shows the different ports, buttons, and indicators on the Gateway. You can use it as a reference during installation or while following the instructions or performing tasks.
