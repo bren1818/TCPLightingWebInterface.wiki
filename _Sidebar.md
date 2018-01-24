@@ -13,3 +13,4 @@
   * [Bridge API Commands For Developer info](https://github.com/bren1818/TCPLightingWebInterface/wiki/Bridge-API-Commands---For-Developer-info)
 * Additional Project Information
   * [API Command List](https://github.com/bren1818/TCPLightingWebInterface/wiki/Project-API)
+*[Other Project Integrations](https://github.com/bren1818/TCPLightingWebInterface/wiki/External-Project-Integrations)
